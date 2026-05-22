@@ -1,0 +1,17 @@
+[project]
+name = "icloud-photos-mcp"
+version = "0.1.0"
+description = "MCP server to query iCloud Photos library for cities and dates"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pyobjc-framework-Photos>=10.0",
+    "pyobjc-framework-CoreLocation>=10.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+icloud-photos-mcp = "icloud_photos_mcp.server:main"
